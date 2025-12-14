@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>有趣的遊戲連結</title>
+    <!-- 載入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 設定字體為 Inter -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* 淺灰色背景 */
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+
+    <div class="w-full max-w-lg bg-white shadow-xl rounded-2xl p-6 md:p-10 border border-gray-100">
+
+        <!-- 標題區塊 -->
+        <header class="text-center mb-8">
+            <h1 class="text-3xl font-extrabold text-blue-700 tracking-tight mb-2">
+                🎮 有趣的遊戲連結清單
+            </h1>
+            <p class="text-gray-500 text-lg">
+                點擊下方連結開始遊戲！
+            </p>
+        </header>
+
+        <!-- 連結卡片容器 -->
+        <div class="space-y-4">
+
+            <!-- 連結 1: Dobble 多寶遊戲 -->
+            <a href="https://mattsue.my.canva.site/dobble" target="_blank" 
+               class="block transform transition duration-300 hover:scale-[1.02] hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-blue-300">
+                <div class="p-4 bg-white border border-blue-200 rounded-xl flex items-center space-x-4 cursor-pointer">
+                    <div class="flex-shrink-0 text-3xl text-blue-500">
+                        <span role="img" aria-label="card game">🃏</span>
+                    </div>
+                    <div>
+                        <p class="text-xl font-semibold text-gray-800">Dobble 多寶遊戲</p>
+                        <p class="text-sm text-blue-600 truncate">
+                            https://mattsue.my.canva.site/dobble
+                        </p>
+                    </div>
+                </div>
+            </a>
+
+            <!-- 連結 2: 反應力遊戲 -->
+            <a href="https://mattsue1003.github.io/lightgame/" target="_blank" 
+               class="block transform transition duration-300 hover:scale-[1.02] hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-green-300">
+                <div class="p-4 bg-white border border-green-200 rounded-xl flex items-center space-x-4 cursor-pointer">
+                    <div class="flex-shrink-0 text-3xl text-green-500">
+                        <span role="img" aria-label="timer">⏱️</span>
+                    </div>
+                    <div>
+                        <p class="text-xl font-semibold text-gray-800">反應力遊戲</p>
+                        <p class="text-sm text-green-600 truncate">
+                            https://mattsue1003.github.io/lightgame/
+                        </p>
+                    </div>
+                </div>
+            </a>
+
+            <!-- 連結 3: 箭頭遊戲 -->
+            <a href="https://mattsue1003.github.io/arrow/" target="_blank" 
+               class="block transform transition duration-300 hover:scale-[1.02] hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-purple-300">
+                <div class="p-4 bg-white border border-purple-200 rounded-xl flex items-center space-x-4 cursor-pointer">
+                    <div class="flex-shrink-0 text-3xl text-purple-500">
+                        <span role="img" aria-label="arrow">⬆️</span>
+                    </div>
+                    <div>
+                        <p class="text-xl font-semibold text-gray-800">箭頭遊戲</p>
+                        <p class="text-sm text-purple-600 truncate">
+                            https://mattsue1003.github.io/arrow/
+                        </p>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- 頁腳/版權資訊 -->
+        <footer class="text-center mt-8 pt-4 border-t border-gray-100">
+            <p class="text-sm text-gray-400">
+                所有連結均在新視窗開啟
+            </p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
